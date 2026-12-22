@@ -15,11 +15,11 @@
 
 | Repository | Description |
 | --- | --- |
-| [🎮 goat-it-web-game](https://github.com/goat-it-labs/goat-it-web-game) | The Goat It web game, built with Nuxt 4 and Vue 3. |
-| [🛠️ goat-it-web-admin](https://github.com/goat-it-labs/goat-it-web-admin) | The admin web app used to manage game content. |
-| [⚙️ goat-it-api](https://github.com/goat-it-labs/goat-it-api) | The NestJS API and the `@goat-it/schemas` package. |
-| [🚢 goat-it-infra](https://github.com/goat-it-labs/goat-it-infra) | Docker Compose, nginx and deploy tooling for the VPS. |
-| [🤖 goat-it-agents](https://github.com/goat-it-labs/goat-it-agents) | AI agent prompts, the GOAT rulebook and audit tooling. |
+| [🎮 goat-it-web-game](https://github.com/antoinezanardi/goat-it-web-game) | The Goat It web game, built with Nuxt 4 and Vue 3. |
+| [🛠️ goat-it-web-admin](https://github.com/antoinezanardi/goat-it-web-admin) | The admin web app used to manage game content. |
+| [⚙️ goat-it-api](https://github.com/antoinezanardi/goat-it-api) | The NestJS API and the `@goat-it/schemas` package. |
+| [🚢 goat-it-infra](https://github.com/antoinezanardi/goat-it-infra) | Docker Compose, nginx and deploy tooling for the VPS. |
+| [🤖 goat-it-agents](https://github.com/antoinezanardi/goat-it-agents) | AI agent prompts, the GOAT rulebook and audit tooling. |
 
 ## 🌐 Links
 
