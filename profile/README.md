@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/goat-it-labs/.github/main/profile/logo.png" alt="Goat It logo" width="160"/>
+  <img src="https://raw.githubusercontent.com/goat-it-labs/.github/main/assets/logos/goat-it-512.png" alt="Goat It logo" width="160"/>
 </p>
 
 <h1 align="center">Goat It 🐐</h1>
